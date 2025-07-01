@@ -1,4 +1,3 @@
-# Is Multiple Roblox Instances a virus?
 No. Please get this application only from [releases](https://github.com/Avaluate/MultipleRobloxInstances/releases) to be sure.
 ## VirusTotal scans
 As of 1 July 2025 (V2.0):
