@@ -6,6 +6,8 @@ No. Only one Roblox account can be opened at a time.
 This is not explicitly against the Roblox Terms of Service. Applications such as Bloxstrap had similar functionality. 
 
 Bloxstrap removed the multiple Roblox instances feature due to fears people were [using it to farm](https://github.com/pizzaboxer/bloxstrap/wiki/Plans-to-remove-multi%E2%80%90instance-launching-from-Bloxstrap) and well as their implementation of multiple Roblox instances being a "hit or miss".
+## What OSes does this run on?
+Windows only.
 ## How this work?
 In essence the application locks the Roblox process. Two locks are made to try and ensure better success:
 ```csharp
