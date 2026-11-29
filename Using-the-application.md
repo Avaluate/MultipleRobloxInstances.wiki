@@ -12,21 +12,22 @@
 >
 > Roblox may minimise itself to the tray. If this is the case, click **Exit** on the Roblox tray icon.
 
-3. Run `MultipleRobloxInstances.exe`. Ensure that all instances of Roblox are already closed
+3. Run `MultipleRobloxInstances.exe`. Ensure that all instances of Roblox are already closed.
 
 4. Launch Roblox from (i.e. a main account) from the **BROWSER VERSION** of Roblox, that is [https://www.roblox.com/home](https://www.roblox.com/home) in a web browser. Wait for Roblox to launch.
 
 > [!CAUTION]
-> It is **impossible to launch the same Roblox accounts at the same time**. Please use different Roblox accounts.
+> It is **impossible** to launch the **same Roblox account** at the same time. Please use different Roblox accounts.
 
-5. Launch Roblox from **another account** (i.e. analternate account) from the browser version of Roblox. Wait for Roblox to launch.
+5. Launch Roblox from **another account** (i.e. an alternate account) from the browser version of Roblox. Wait for Roblox to launch.
 
 > [!NOTE]
-> There are many ways to have multiple Roblox accounts in a browser. In order of convenience:
-> * **Create a new browser profile**. This is a safe and convenient option, but requires some setup. This can be done in Chrome (left image), Firefox (right image), and other browsers.
+> There are many ways to have multiple Roblox accounts in a browser. In order of suggested method:
+> * **Create a new browser profile**. This is a simple and convenient option for most people. This can be done in Chrome (left image), Firefox (right image), and other browsers.
 >
 > <img width="480" height="500" alt="s3rcOAFFry" src="https://github.com/user-attachments/assets/7cf4f23b-ddb0-498a-b196-26461e8a6e40"/>
 >
 > * Use a **Roblox account manager** application. [Roblox Account Manager by Evanovar](https://github.com/evanovar/RobloxAccountManager) is a good alternative to Multiple Roblox Instances, and can help counter Roblox fingerprinting, but is a more involved process.
-> * Use a **browser extension** that allows for logging into multiple Roblox accounts. This is **not recommended** as there have been many instances of malicious Roblox extensions.
 > * Use the **switch accounts** function on Roblox. This is **not recommended** as this lets Roblox link accounts together.
+> * Log out of one account and log into another one. This is slow and lets Roblox link accounts together.
+> * Use a **browser extension** that allows for logging into multiple Roblox accounts. This is **possibly dangerous** as there have been many instances of malicious Roblox extensions.
