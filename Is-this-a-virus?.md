@@ -1,5 +1,5 @@
 > [!CAUTION]
-> Users should **only download Multiple Roblox Instances from [releases](https://github.com/Avaluate/MultipleRobloxInstances/releases)**. Any other source claiming to be Multiple Roblox Instances should not be trusted.
+> **Only download Multiple Roblox Instances from [releases](https://github.com/Avaluate/MultipleRobloxInstances/releases)**. Anyone else claiming to be Multiple Roblox Instances should not be trusted.
 
 Multiple Roblox Instances is **not malware** and is **safe to use**. People who are unconvinced can build Multiple Roblox Instances from source.
 
