@@ -5,8 +5,8 @@ Multiple Roblox Instances is not malware. Users who are unconvinced can build Mu
 
 ## VirusTotal scans
 As of 29 November 2026 (Version 2.3), for `MultipleRobloxInstances.exe`:
-* [Hybrid Analysis scan](https://hybrid-analysis.com/sample/805ca242e9dad9f9a51ef0aa264004c860a2f49c79aae62ef7776c5204ae66ee): 0/100 threat score
-* [VirusTotal Scan](https://www.virustotal.com/gui/file/805ca242e9dad9f9a51ef0aa264004c860a2f49c79aae62ef7776c5204ae66ee): 2/68 score
+* [Hybrid Analysis scan](https://hybrid-analysis.com/sample/c102c7f15b8723668a7bdcfe8e31dfad7bcbf7de60da19d7431d8a9598bb9aa9): 0/100 threat score
+* [VirusTotal Scan](https://www.virustotal.com/gui/file/c102c7f15b8723668a7bdcfe8e31dfad7bcbf7de60da19d7431d8a9598bb9aa9): 0/68 score
 
 ## Logical explanation
 * **Multiple Roblox Instances** in releases is **not obfuscated**, meaning a .NET decompiler like ILSpy can be used to inspect the output
