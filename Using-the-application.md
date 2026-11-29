@@ -2,7 +2,7 @@
 > [!NOTE]
 > Read these instructions **step by step** before asking for help.
 
-1. Go to the [releases page](https://github.com/Avaluate/MultipleRobloxInstances/releases), find the **latest version** of Multiple Roblox Instances, and **download `MultipleRobloxInstances.exe`.
+1. Go to the [releases page](https://github.com/Avaluate/MultipleRobloxInstances/releases), find the **latest version** of Multiple Roblox Instances, and **download `MultipleRobloxInstances.exe`**.
 
 2. Install the **.NET Desktop Runtime 11.0.0** from Microsoft ([link](https://dotnet.microsoft.com/en-us/download/dotnet/11.0)). The x86 version can downloaded [here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-11.0.0-windows-x86-installer), or the x64 version can be downloaded [here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-11.0.0-windows-x64-installer).
 
